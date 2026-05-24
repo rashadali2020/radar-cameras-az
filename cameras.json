@@ -1,0 +1,16 @@
+[
+  {
+    "lat": 40.3812,
+    "lng": 49.8234,
+    "type": "fixed",
+    "speed": 60,
+    "note": "Yaşadığınız yer — 1-ci kamera"
+  },
+  {
+    "lat": 40.3901,
+    "lng": 49.8312,
+    "type": "fixed",
+    "speed": 80,
+    "note": "2-ci kamera"
+  }
+]
